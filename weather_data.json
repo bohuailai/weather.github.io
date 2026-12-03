@@ -1,9 +1,9 @@
 {
   "city": "Taipei",
-  "temperature": 20.2,
-  "feels_like": 20.6,
+  "temperature": 24.4,
+  "feels_like": 24.4,
   "description": "晴，少雲",
-  "humidity": 86,
-  "wind_speed": 1.5,
-  "last_update": "2026-12-03 02:32:44"
+  "humidity": 55,
+  "wind_speed": 6.2,
+  "last_update": "2026-12-04 03:57:09"
 }
